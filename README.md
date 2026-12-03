@@ -19,5 +19,6 @@ I'm a freshman at the University of Pennsylvania studying electrical engineering
 | [claude-skills](https://github.com/rgosmano/claude-skills) | 18 skills I wrote for Claude Code and Codex, mostly for Roblox game design, forecasting agents, experiment tracking and handoffs. |
 | [odds-desk](https://github.com/rgosmano/odds-desk) | Static site for practicing probability questions from quant trading interviews, with a study guide, game room and problem bank. |
 | [winter-cabin](https://github.com/rgosmano/winter-cabin) | A pixel-art winter cabin backdrop mod for Claude sessions in the desktop app. |
+| [river-room-poker](https://github.com/rgosmano/river-room-poker) | Browser poker trainer. Play Texas hold'em against three computer opponents, review each hand and read the strategy guide. |
 
 All trading and forecasting code is paper only and is not investment advice.
