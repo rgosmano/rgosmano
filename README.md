@@ -16,5 +16,8 @@ I'm a freshman at the University of Pennsylvania studying electrical engineering
 | [steal-a-peptide](https://github.com/rgosmano/steal-a-peptide) | Roblox base-stealing collector game built with Rojo. Grab Peps off the Ribosome belt, guard them in your Lab and fold two into a new shape. |
 | [The-Daily-Compound](https://github.com/rgosmano/The-Daily-Compound) | A daily markets and biotech briefing. A Claude scheduled task writes each edition and GitHub Actions publishes it to a site with an RSS feed. |
 | [oval-hopper](https://github.com/rgosmano/oval-hopper) | My Builders Buildathon entry for the Mech Royale track. Built a Python bot first, then adapted an MIT-licensed Go bot, with credit in the README. |
+| [claude-skills](https://github.com/rgosmano/claude-skills) | 18 skills I wrote for Claude Code and Codex, mostly for Roblox game design, forecasting agents, experiment tracking and handoffs. |
+| [odds-desk](https://github.com/rgosmano/odds-desk) | Static site for practicing probability questions from quant trading interviews, with a study guide, game room and problem bank. |
+| [winter-cabin](https://github.com/rgosmano/winter-cabin) | A pixel-art winter cabin backdrop mod for Claude sessions in the desktop app. |
 
 All trading and forecasting code is paper only and is not investment advice.
